@@ -28,6 +28,16 @@ Plataforma para publicar libros disponibles y coordinar intercambios entre lecto
 
 [Ver demo](https://bookswap-demo.onrender.com/) · [Ver código y capturas](https://github.com/juanelooisga/bookswap)
 
+## Proyecto complementario de frontend
+
+### Mini eCommerce JavaScript
+
+Tiendita de demostración con un catálogo que carga productos desde la API de DummyJSON. Implementé búsqueda, filtros por categoría, paginación y un carrito que conserva productos y cantidades al recargar la página con `localStorage`.
+
+**Tecnologías:** HTML, CSS, JavaScript y Vite.
+
+[Ver código e instrucciones](https://github.com/juanelooisga/mini-ecommerce-js)
+
 ## Tecnologías
 
 - **Frontend:** JavaScript, Vue.js, HTML y CSS.
