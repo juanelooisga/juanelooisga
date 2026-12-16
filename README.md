@@ -2,23 +2,29 @@
 
 **Desarrollador Full Stack Junior · Aguascalientes, México**
 
-Desarrollo aplicaciones web que conectan una interfaz con APIs REST y bases de datos relacionales. Mis proyectos de portafolio incluyen un sistema de gestión para una agencia automotriz y una plataforma de intercambio de libros.
+Desarrollo aplicaciones web de punta a punta. Diseño la interfaz, implemento la API y preparo el despliegue para que se pueda probar el flujo de cada proyecto.
 
 ## Proyectos destacados
 
 ### Agencia AutoPro
 
-Aplicación web para gestionar una agencia automotriz. En la demo puedes registrar una sucursal y probar los cálculos del sistema.
+Sistema web para gestionar sucursales, personal, clientes y vehículos, y seguir una operación desde el apartado hasta la venta.
 
-**Tecnologías:** Vue.js, JavaScript, Node.js y Express.
+- **Qué implementé:** conecté la interfaz de Vue con una API REST en Express para registrar y actualizar los datos de la agencia. Implementé el cálculo de precios por zona, los descuentos para clientes y el cambio de estado de un vehículo entre disponible, apartado y vendido.
+- **Qué puedes probar:** registra una sucursal, consulta el precio de un vehículo según su zona y recorre el flujo de apartado y venta con datos de ejemplo.
+
+**Tecnologías:** Vue.js, Vite, JavaScript, Node.js y Express. El sistema guarda los datos en JSON.
 
 [Ver demo](https://agencia-autopro-demo.onrender.com/) · [Ver código](https://github.com/juanelooisga/agencia-automotriz)
 
 ### BookSwap
 
-Plataforma para publicar y buscar libros, solicitar intercambios y enviar mensajes entre lectores. La demo se ejecuta en Render y usa MySQL.
+Plataforma para publicar libros disponibles y coordinar intercambios entre lectores.
 
-**Tecnologías:** HTML, CSS, JavaScript, PHP, PDO y MySQL.
+- **Qué implementé:** desarrollé la interfaz y la API REST en PHP, y modelé siete tablas en MySQL para guardar perfiles, libros, solicitudes, mensajes, calificaciones, notificaciones e historial. Al aceptar una solicitud, el sistema registra el cambio y genera la notificación y el historial asociados.
+- **Qué puedes probar:** busca «El principito», consulta quién lo publicó y prueba una solicitud de intercambio con los lectores de ejemplo. La demo usa datos ficticios.
+
+**Tecnologías:** HTML, CSS, JavaScript, PHP, PDO y MySQL. La demo ejecuta PHP en un contenedor Docker en Render y se conecta a MySQL en Filess.
 
 [Ver demo](https://bookswap-demo.onrender.com/) · [Ver código y capturas](https://github.com/juanelooisga/bookswap)
 
