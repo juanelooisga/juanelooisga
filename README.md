@@ -28,6 +28,7 @@ Plataforma para publicar y buscar libros, solicitar intercambios y enviar mensaj
 - **Backend y datos:** Node.js, Express, PHP, APIs REST, SQL y MySQL.
 - **Herramientas:** Git, GitHub, Docker y Render.
 - **Otros lenguajes:** conocimientos de Python y Java.
+- **Computación en la nube:** conocimientos de AWS y Microsoft Azure.
 
 ## Formación
 
