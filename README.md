@@ -36,7 +36,7 @@ Tiendita de demostración con un catálogo que carga productos desde la API de D
 
 **Tecnologías:** HTML, CSS, JavaScript y Vite.
 
-[Ver código e instrucciones](https://github.com/juanelooisga/mini-ecommerce-js)
+[Ver demo](https://juanelooisga.github.io/mini-ecommerce-js/) · [Ver código e instrucciones](https://github.com/juanelooisga/mini-ecommerce-js)
 
 ## Tecnologías
 
