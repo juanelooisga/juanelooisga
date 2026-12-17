@@ -42,6 +42,8 @@ Tiendita de demostración con un catálogo que carga productos desde la API de D
 
 [Ver demo](https://juanelooisga.github.io/mini-ecommerce-js/) · [Ver código e instrucciones](https://github.com/juanelooisga/mini-ecommerce-js)
 
+*El catálogo puede tardar unos segundos en mostrar los productos de DummyJSON.*
+
 ## Tecnologías
 
 - **Frontend:** JavaScript, React, Next.js, Vue.js, HTML y CSS.
