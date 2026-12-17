@@ -17,6 +17,8 @@ Sistema web para gestionar sucursales, personal, clientes y vehículos, y seguir
 
 [Ver demo](https://agencia-autopro-demo.onrender.com/) · [Ver código](https://github.com/juanelooisga/agencia-automotriz)
 
+*Si el servidor de Render estaba inactivo, la primera carga puede tardar alrededor de un minuto.*
+
 ### BookSwap
 
 Plataforma para publicar libros disponibles y coordinar intercambios entre lectores.
@@ -27,6 +29,8 @@ Plataforma para publicar libros disponibles y coordinar intercambios entre lecto
 **Tecnologías:** HTML, CSS, JavaScript, PHP, PDO y MySQL. La demo ejecuta PHP en un contenedor Docker en Render y se conecta a MySQL en Filess.
 
 [Ver demo](https://bookswap-demo.onrender.com/) · [Ver código y capturas](https://github.com/juanelooisga/bookswap)
+
+*Si el servidor de Render estaba inactivo, la primera carga puede tardar alrededor de un minuto.*
 
 ## Proyecto complementario de frontend
 
@@ -40,7 +44,7 @@ Tiendita de demostración con un catálogo que carga productos desde la API de D
 
 ## Tecnologías
 
-- **Frontend:** JavaScript, Vue.js, HTML y CSS.
+- **Frontend:** JavaScript, React, Next.js, Vue.js, HTML y CSS.
 - **Backend y datos:** Node.js, Express, PHP, APIs REST, SQL y MySQL.
 - **Herramientas:** Git, GitHub, Docker y Render.
 - **Otros lenguajes:** conocimientos de Python y Java.
